@@ -8,7 +8,7 @@ Miniproject relove
 $ npm install
 ```
 
-## setup envirement variable
+## setup environment variable
 
 ### Server Port
 
